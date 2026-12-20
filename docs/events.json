@@ -1,25 +1,9 @@
 {
   "source": "offbeat",
   "source_url": "https://calendar.offbeat.com/calendars/all-events",
-  "generated_at": "2026-12-19T21:25:14.473384+00:00",
-  "count": 20,
+  "generated_at": "2026-12-20T05:11:07.191991+00:00",
+  "count": 19,
   "events": [
-    {
-      "id": "offbeat-event-4708605",
-      "source": "offbeat",
-      "title": "Two Friends Improv Theater\u2019s mission is to support the New Orleans community through performance and education.",
-      "venue": "The Actor's Apothecary",
-      "start": "2026-12-19T18:00:00.000-08:00",
-      "end": "2026-12-19T20:00:00.000-08:00",
-      "categories": [
-        "Comedy"
-      ],
-      "moreinfo": "https://www.theactorsapothecary.com/events",
-      "ticket_url": "https://www.theactorsapothecary.com/events",
-      "event_url": "https://calendar.offbeat.com/calendars/all-events/4708605",
-      "description": "Venue: The Actor's Apothecary\nStarts: 2026-12-19T18:00:00.000-08:00\nEnds: 2026-12-19T20:00:00.000-08:00\nCategories: Comedy\nMore info: https://www.theactorsapothecary.com/events\nTickets: https://www.theactorsapothecary.com/events\n\nTwo Friends Improv Team is one of the best teams in New Orleans. Catch one of their hilarious shows twice a month.\u00a0\n\n\n\n\nThe First Wednesday of every month\u00a0\n\n\n\n\n&\u00a0\n\n\n\n\nThe Third Saturday of every month\n\n\n\n\n$10 at the door",
-      "pubDate": "Fri, 16 Jan 2026 12:16:41 -0800"
-    },
     {
       "id": "offbeat-event-4932314",
       "source": "offbeat",
@@ -85,7 +69,7 @@
       "source": "offbeat",
       "title": "New Orleans sons, Norman and Rickey Caesar, are products of a long musical legacy, the undisputed keepers of the uptown funk. They make it do what it do.",
       "venue": "Blue Nile",
-      "start": "2026-12-26T19:30:00.000-06:00",
+      "start": "2026-12-26T17:30:00.000-08:00",
       "end": null,
       "categories": [
         "Music - Cajun, Zydeco",
@@ -99,15 +83,15 @@
       "moreinfo": "https://www.bluenilelive.com/",
       "ticket_url": "",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932289",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-26T19:30:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.\n\nDOORS 7PM.",
-      "pubDate": "Sat, 28 Nov 2026 14:51:31 -0600"
+      "description": "Venue: Blue Nile\nStarts: 2026-12-26T17:30:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nAGES 21+   FREE ADMISSION WITH VALID I.D.\u00a0& DRINK PURCHASES.\n\nDOORS 7PM.",
+      "pubDate": "Sat, 28 Nov 2026 12:51:31 -0800"
     },
     {
       "id": "offbeat-event-4932318",
       "source": "offbeat",
       "title": "AFROBEATS ON FRENCHMEN\n",
       "venue": "Blue Nile",
-      "start": "2026-12-26T22:00:00.000-06:00",
+      "start": "2026-12-26T20:00:00.000-08:00",
       "end": null,
       "categories": [
         "Music - Cajun, Zydeco",
@@ -121,8 +105,8 @@
       "moreinfo": "https://www.bluenilelive.com/",
       "ticket_url": "",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932318",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-26T22:00:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nBlue Nile presents Afrobeat NOLA with DJ Ojay & Kodjo the Mojo\n\nAGES 21+. FREE ADMISSION WITH VALID I.D. & Drink Purchases.",
-      "pubDate": "Sat, 28 Nov 2026 14:58:12 -0600"
+      "description": "Venue: Blue Nile\nStarts: 2026-12-26T20:00:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\n\nBlue Nile presents Afrobeat NOLA with DJ Ojay & Kodjo the Mojo\n\nAGES 21+. FREE ADMISSION WITH VALID I.D. & Drink Purchases.",
+      "pubDate": "Sat, 28 Nov 2026 12:58:12 -0800"
     },
     {
       "id": "offbeat-event-4932051",
@@ -165,23 +149,23 @@
       "source": "offbeat",
       "title": "Laughing Jack's Presents: \"Humpday HiJenks\" Comedy Open Mic at One More Pie in the French Quarter where the French Market meets Jackson Square. Hosted By: Jackie Jenkins Jr.",
       "venue": "One More Pie",
-      "start": "2026-12-30T22:00:00.000-05:00",
-      "end": "2026-12-31T00:00:00.000-05:00",
+      "start": "2026-12-30T19:00:00.000-08:00",
+      "end": "2026-12-30T21:00:00.000-08:00",
       "categories": [
         "Comedy"
       ],
       "moreinfo": "Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ",
       "ticket_url": "",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4597919",
-      "description": "Venue: One More Pie\nStarts: 2026-12-30T22:00:00.000-05:00\nEnds: 2026-12-31T00:00:00.000-05:00\nCategories: Comedy\nMore info: Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ\n\nReady to get over that midweek slump? Laughing Jack's Presents: \"Humpday HiJenks\" is the perfect way to do it! Join us at One More Pie in the French Quarter where the French Market meets Jackson Square for an Open Mic comedy show, hosted by the hilarious Jackie Jenkins Jr. Grab a seat, enjoy half-off pizza specials, and get ready for a night of laughs.",
-      "pubDate": "Tue, 21 Oct 2025 15:03:53 -0400"
+      "description": "Venue: One More Pie\nStarts: 2026-12-30T19:00:00.000-08:00\nEnds: 2026-12-30T21:00:00.000-08:00\nCategories: Comedy\nMore info: Laughin Jack's Productions, LLC Presents: Humpday HiJenks - 504Comedy https://share.google/nqbblGCq5hJS4cPjZ\n\nReady to get over that midweek slump? Laughing Jack's Presents: \"Humpday HiJenks\" is the perfect way to do it! Join us at One More Pie in the French Quarter where the French Market meets Jackson Square for an Open Mic comedy show, hosted by the hilarious Jackie Jenkins Jr. Grab a seat, enjoy half-off pizza specials, and get ready for a night of laughs.",
+      "pubDate": "Tue, 21 Oct 2025 12:03:53 -0700"
     },
     {
       "id": "offbeat-event-4932260",
       "source": "offbeat",
       "title": "2026 GRAMMY NOMINEE New Breed Brass Band\n",
       "venue": "Blue Nile",
-      "start": "2026-12-30T23:00:00.000-04:00",
+      "start": "2026-12-30T19:00:00.000-08:00",
       "end": null,
       "categories": [
         "Music - Cajun, Zydeco",
@@ -195,8 +179,8 @@
       "moreinfo": "https://www.bluenilelive.com",
       "ticket_url": "",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932260",
-      "description": "Venue: Blue Nile\nStarts: 2026-12-30T23:00:00.000-04:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com\n\nNew Breed is the new sound of New Orleans, and its members have learned from the city's best including Troy \u201cTrombone Shorty\u201d Andrews and James \u201c12\u201d Andrews.\u00a0\n\nNew Breed takes the NOLA second-line brass band tradition to all-new places.\n\nAGES 21+   FREE ADMISSION WITH VALID I.D. & DRINK PURCHASES",
-      "pubDate": "Sat, 28 Nov 2026 16:42:00 -0400"
+      "description": "Venue: Blue Nile\nStarts: 2026-12-30T19:00:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com\n\nNew Breed is the new sound of New Orleans, and its members have learned from the city's best including Troy \u201cTrombone Shorty\u201d Andrews and James \u201c12\u201d Andrews.\u00a0\n\nNew Breed takes the NOLA second-line brass band tradition to all-new places.\n\nAGES 21+   FREE ADMISSION WITH VALID I.D. & DRINK PURCHASES",
+      "pubDate": "Sat, 28 Nov 2026 12:42:00 -0800"
     },
     {
       "id": "offbeat-event-4897920",
@@ -257,7 +241,7 @@
       "source": "offbeat",
       "title": "Blue Nile presents Lyndsey Smith",
       "venue": "Blue Nile",
-      "start": "2027-01-01T21:00:00.000-07:00",
+      "start": "2027-01-01T20:00:00.000-08:00",
       "end": null,
       "categories": [
         "Music - Cajun, Zydeco",
@@ -271,15 +255,15 @@
       "moreinfo": "https://www.bluenilelive.com/",
       "ticket_url": "https://www.showpass.com/lyndsey-smith/",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4939689",
-      "description": "Venue: Blue Nile\nStarts: 2027-01-01T21:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\nTickets: https://www.showpass.com/lyndsey-smith/\n\nAdvance Tickets $15\n\nLyndsey Smith (Vocalist), the \"Goddaughter of Soul,\" is an award-winning vocalist delivering a powerful fusion of Rock \u2018n\u2019 Roll and Soul music. Her transformative voice, forged through personal pain and triumph, consistently uplifts her audience. Lyndsey\u2019s magnetic and unforgettable performances showcase powerhouse vocals, sultry delivery, and electric stage presence, inspired by legends like Etta James and Tina Turner.\u00a0\n\nALL SHOWS AGES 21+ FREE ADMISSION WITH VALID I.D.",
-      "pubDate": "Fri, 18 Dec 2026 17:51:32 -0700"
+      "description": "Venue: Blue Nile\nStarts: 2027-01-01T20:00:00.000-08:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://www.bluenilelive.com/\nTickets: https://www.showpass.com/lyndsey-smith/\n\nAdvance Tickets $15\n\nLyndsey Smith (Vocalist), the \"Goddaughter of Soul,\" is an award-winning vocalist delivering a powerful fusion of Rock \u2018n\u2019 Roll and Soul music. Her transformative voice, forged through personal pain and triumph, consistently uplifts her audience. Lyndsey\u2019s magnetic and unforgettable performances showcase powerhouse vocals, sultry delivery, and electric stage presence, inspired by legends like Etta James and Tina Turner.\u00a0\n\nALL SHOWS AGES 21+ FREE ADMISSION WITH VALID I.D.",
+      "pubDate": "Fri, 18 Dec 2026 16:51:32 -0800"
     },
     {
       "id": "offbeat-event-4897919",
       "source": "offbeat",
       "title": "Comedy Gumbeaux is one of New Orleans longest running comedy shows.",
       "venue": "The Howlin' Wolf",
-      "start": "2027-01-07T16:00:00.000-07:00",
+      "start": "2027-01-07T15:00:00.000-08:00",
       "end": null,
       "categories": [
         "Comedy"
@@ -287,15 +271,15 @@
       "moreinfo": "",
       "ticket_url": "www.thehowlinwolf.com",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4897919",
-      "description": "Venue: The Howlin' Wolf\nStarts: 2027-01-07T16:00:00.000-07:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
-      "pubDate": "Thu, 03 Sep 2026 15:36:54 -0600"
+      "description": "Venue: The Howlin' Wolf\nStarts: 2027-01-07T15:00:00.000-08:00\nCategories: Comedy\nTickets: www.thehowlinwolf.com\n\nNow celebrating 16 years at the Howlin Wolf.  It is the Premier comedy show in the city. Comedy Gumbeaux Comedy Gumbeaux is considered a pro/am show. Is divided into three segments. The first segment is called the rising stars where those who are new to comedy or new to Comedy Gumbeaux get to perform their best three minute sets. Then the pros take over this is where season vets, touring comics and some national and even international comedians hit the stage. The third and final segment is for our drop ins. Anyone who may arrive a little late that would like to drop in and do sometime. You don\u2019t wanna miss the fun.",
+      "pubDate": "Thu, 03 Sep 2026 14:36:54 -0700"
     },
     {
       "id": "offbeat-event-4932949",
       "source": "offbeat",
       "title": "The second show in our 2026-27 Performances for Young Audiences series. ",
       "venue": "Starlight",
-      "start": "2027-02-20T10:00:00.000-07:00",
+      "start": "2027-02-20T09:00:00.000-08:00",
       "end": null,
       "categories": [
         "New Orleans & Louisiana Culture",
@@ -306,15 +290,15 @@
       "moreinfo": "https://tickets.kcstarlight.com/invisible-boy/5419",
       "ticket_url": "https://tickets.kcstarlight.com/invisible-boy/5419",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932949",
-      "description": "Venue: Starlight\nStarts: 2027-02-20T10:00:00.000-07:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/invisible-boy/5419\nTickets: https://tickets.kcstarlight.com/invisible-boy/5419\n\nPublic performances of The Invisible Boy are on Saturday, February 20 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Invisible Boy is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nMeet Brian. No one notices him. No one includes him. He just feels invisible. But everything suddenly changes when a new student named Justin arrives. A bit of creativity helps form a new friendship, unleashing Brian\u2019s lively personality and vivid imagination. This high-spirited musical, complete with fun songs and heartfelt humor, will help us all discover the possibilities that begin with a simple act of kindness.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
-      "pubDate": "Tue, 01 Dec 2026 13:35:12 -0700"
+      "description": "Venue: Starlight\nStarts: 2027-02-20T09:00:00.000-08:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/invisible-boy/5419\nTickets: https://tickets.kcstarlight.com/invisible-boy/5419\n\nPublic performances of The Invisible Boy are on Saturday, February 20 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Invisible Boy is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nMeet Brian. No one notices him. No one includes him. He just feels invisible. But everything suddenly changes when a new student named Justin arrives. A bit of creativity helps form a new friendship, unleashing Brian\u2019s lively personality and vivid imagination. This high-spirited musical, complete with fun songs and heartfelt humor, will help us all discover the possibilities that begin with a simple act of kindness.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
+      "pubDate": "Tue, 01 Dec 2026 12:35:12 -0800"
     },
     {
       "id": "offbeat-event-4932950",
       "source": "offbeat",
       "title": "The second show in our 2026-27 Performances for Young Audiences series. ",
       "venue": "Starlight",
-      "start": "2027-02-20T13:00:00.000-07:00",
+      "start": "2027-02-20T12:00:00.000-08:00",
       "end": null,
       "categories": [
         "New Orleans & Louisiana Culture",
@@ -325,15 +309,15 @@
       "moreinfo": "https://tickets.kcstarlight.com/invisible-boy/5419",
       "ticket_url": "https://tickets.kcstarlight.com/invisible-boy/5419",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932950",
-      "description": "Venue: Starlight\nStarts: 2027-02-20T13:00:00.000-07:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/invisible-boy/5419\nTickets: https://tickets.kcstarlight.com/invisible-boy/5419\n\nPublic performances of The Invisible Boy are on Saturday, February 20 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Invisible Boy is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nMeet Brian. No one notices him. No one includes him. He just feels invisible. But everything suddenly changes when a new student named Justin arrives. A bit of creativity helps form a new friendship, unleashing Brian\u2019s lively personality and vivid imagination. This high-spirited musical, complete with fun songs and heartfelt humor, will help us all discover the possibilities that begin with a simple act of kindness.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
-      "pubDate": "Tue, 01 Dec 2026 13:35:13 -0700"
+      "description": "Venue: Starlight\nStarts: 2027-02-20T12:00:00.000-08:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/invisible-boy/5419\nTickets: https://tickets.kcstarlight.com/invisible-boy/5419\n\nPublic performances of The Invisible Boy are on Saturday, February 20 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Invisible Boy is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nMeet Brian. No one notices him. No one includes him. He just feels invisible. But everything suddenly changes when a new student named Justin arrives. A bit of creativity helps form a new friendship, unleashing Brian\u2019s lively personality and vivid imagination. This high-spirited musical, complete with fun songs and heartfelt humor, will help us all discover the possibilities that begin with a simple act of kindness.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
+      "pubDate": "Tue, 01 Dec 2026 12:35:13 -0800"
     },
     {
       "id": "offbeat-event-4932943",
       "source": "offbeat",
       "title": "The third and final show of our 2026-27 Performances for Young Audiences Series! ",
       "venue": "Starlight",
-      "start": "2027-04-03T10:00:00.000-06:00",
+      "start": "2027-04-03T12:00:00.000-04:00",
       "end": null,
       "categories": [
         "New Orleans & Louisiana Culture",
@@ -344,15 +328,15 @@
       "moreinfo": "https://tickets.kcstarlight.com/gruffalo/5426",
       "ticket_url": "https://tickets.kcstarlight.com/gruffalo/5426",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932943",
-      "description": "Venue: Starlight\nStarts: 2027-04-03T10:00:00.000-06:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/gruffalo/5426\nTickets: https://tickets.kcstarlight.com/gruffalo/5426\n\nPublic performances for The Gruffalo are on Saturday, April 3 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Gruffalo is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nOn a daring adventure in search of hazelnuts, Mouse meets the cunning Fox, the eccentric old Owl and the high-spirited Snake. Will the story of the scary Gruffalo save Mouse from ending up as dinner for these hungry woodland creatures? After all, there\u2019s no such thing as a Gruffalo\u2013is there?\n\nSongs, laughs and mischievous fun for children aged 3 and up and their grown-ups, from Tall Stories, creators of imaginative storytelling theatre, where everything is possible.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
-      "pubDate": "Tue, 01 Dec 2026 13:33:23 -0700"
+      "description": "Venue: Starlight\nStarts: 2027-04-03T12:00:00.000-04:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/gruffalo/5426\nTickets: https://tickets.kcstarlight.com/gruffalo/5426\n\nPublic performances for The Gruffalo are on Saturday, April 3 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Gruffalo is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nOn a daring adventure in search of hazelnuts, Mouse meets the cunning Fox, the eccentric old Owl and the high-spirited Snake. Will the story of the scary Gruffalo save Mouse from ending up as dinner for these hungry woodland creatures? After all, there\u2019s no such thing as a Gruffalo\u2013is there?\n\nSongs, laughs and mischievous fun for children aged 3 and up and their grown-ups, from Tall Stories, creators of imaginative storytelling theatre, where everything is possible.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
+      "pubDate": "Tue, 01 Dec 2026 15:33:23 -0500"
     },
     {
       "id": "offbeat-event-4932944",
       "source": "offbeat",
       "title": "The third and final show of our 2026-27 Performances for Young Audiences Series! ",
       "venue": "Starlight",
-      "start": "2027-04-03T13:00:00.000-06:00",
+      "start": "2027-04-03T12:00:00.000-07:00",
       "end": null,
       "categories": [
         "New Orleans & Louisiana Culture",
@@ -363,15 +347,15 @@
       "moreinfo": "https://tickets.kcstarlight.com/gruffalo/5426",
       "ticket_url": "https://tickets.kcstarlight.com/gruffalo/5426",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932944",
-      "description": "Venue: Starlight\nStarts: 2027-04-03T13:00:00.000-06:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/gruffalo/5426\nTickets: https://tickets.kcstarlight.com/gruffalo/5426\n\nPublic performances for The Gruffalo are on Saturday, April 3 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Gruffalo is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nOn a daring adventure in search of hazelnuts, Mouse meets the cunning Fox, the eccentric old Owl and the high-spirited Snake. Will the story of the scary Gruffalo save Mouse from ending up as dinner for these hungry woodland creatures? After all, there\u2019s no such thing as a Gruffalo\u2013is there?\n\nSongs, laughs and mischievous fun for children aged 3 and up and their grown-ups, from Tall Stories, creators of imaginative storytelling theatre, where everything is possible.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
-      "pubDate": "Tue, 01 Dec 2026 13:33:24 -0700"
+      "description": "Venue: Starlight\nStarts: 2027-04-03T12:00:00.000-07:00\nCategories: New Orleans & Louisiana Culture, Arts: Museums, Galleries, Film, Books, Theater, Stage & Dance, Events - Miscellaneous\nMore info: https://tickets.kcstarlight.com/gruffalo/5426\nTickets: https://tickets.kcstarlight.com/gruffalo/5426\n\nPublic performances for The Gruffalo are on Saturday, April 3 at 11 a.m. & 2 p.m. Runtime for the show is 1 hour.\n\nThe Gruffalo is appropriate for families with children ages 5-9 but can be enjoyed by everyone. Tickets are $15 (+$2.10 fees) per person. All attendees must have a ticket.\n\nOn a daring adventure in search of hazelnuts, Mouse meets the cunning Fox, the eccentric old Owl and the high-spirited Snake. Will the story of the scary Gruffalo save Mouse from ending up as dinner for these hungry woodland creatures? After all, there\u2019s no such thing as a Gruffalo\u2013is there?\n\nSongs, laughs and mischievous fun for children aged 3 and up and their grown-ups, from Tall Stories, creators of imaginative storytelling theatre, where everything is possible.\n\nPerformances for Young Audiences at Starlight are brought to you by Children's Mercy with support from PNC.",
+      "pubDate": "Tue, 01 Dec 2026 12:33:24 -0800"
     },
     {
       "id": "offbeat-event-4932938",
       "source": "offbeat",
       "title": "Russell Dickerson with Lauren Alaina and Blake Proehl will play Starlight on July 16, 2027!",
       "venue": "Starlight",
-      "start": "2027-07-16T18:00:00.000-06:00",
+      "start": "2027-07-16T17:00:00.000-07:00",
       "end": null,
       "categories": [
         "Music - Cajun, Zydeco",
@@ -385,8 +369,8 @@
       "moreinfo": "https://tickets.kcstarlight.com/russell-dickerson",
       "ticket_url": "https://tickets.kcstarlight.com/russell-dickerson",
       "event_url": "https://calendar.offbeat.com/calendars/all-events/4932938",
-      "description": "Venue: Starlight\nStarts: 2027-07-16T18:00:00.000-06:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://tickets.kcstarlight.com/russell-dickerson\nTickets: https://tickets.kcstarlight.com/russell-dickerson\n\nTickets go on sale at kcstarlight.com Friday, December 4 at 10 a.m.\n\nRussell Dickerson brings his chart-topping hits \u201cYours,\u201d \u201cBlue Tacoma,\u201d and \u201cGod Gave Me a Girl,\u201d to Starlight.\n\nGet ready for an energetic mix of modern country, catchy melodies and heartfelt storytelling.\n\nThis event is a part of the Capitol Federal concert series",
-      "pubDate": "Tue, 01 Dec 2026 13:20:52 -0700"
+      "description": "Venue: Starlight\nStarts: 2027-07-16T17:00:00.000-07:00\nCategories: Music - Cajun, Zydeco, Music - R&B, Funk, Brass Band, MG Indian, Music - Rock, Pop, Roots, Cover, Music - Classical, Music - Jazz & Blues, Music - Acoustic, Songwriter, Ethnic, Music - Other\nMore info: https://tickets.kcstarlight.com/russell-dickerson\nTickets: https://tickets.kcstarlight.com/russell-dickerson\n\nTickets go on sale at kcstarlight.com Friday, December 4 at 10 a.m.\n\nRussell Dickerson brings his chart-topping hits \u201cYours,\u201d \u201cBlue Tacoma,\u201d and \u201cGod Gave Me a Girl,\u201d to Starlight.\n\nGet ready for an energetic mix of modern country, catchy melodies and heartfelt storytelling.\n\nThis event is a part of the Capitol Federal concert series",
+      "pubDate": "Tue, 01 Dec 2026 12:20:52 -0800"
     }
   ]
 }
